@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "st10487615.Functions": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7093",
+      "launchBrowser": false
+    }
+  }
+}

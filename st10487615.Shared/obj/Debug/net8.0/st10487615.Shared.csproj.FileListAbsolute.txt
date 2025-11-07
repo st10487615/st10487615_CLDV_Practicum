@@ -1,0 +1,11 @@
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\bin\Debug\net8.0\st10487615.Shared.deps.json
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\bin\Debug\net8.0\st10487615.Shared.dll
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\bin\Debug\net8.0\st10487615.Shared.pdb
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\obj\Debug\net8.0\st10487615.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\obj\Debug\net8.0\st10487615.Shared.AssemblyInfoInputs.cache
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\obj\Debug\net8.0\st10487615.Shared.AssemblyInfo.cs
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\obj\Debug\net8.0\st10487615.Shared.csproj.CoreCompileInputs.cache
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\obj\Debug\net8.0\st10487615.Shared.dll
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\obj\Debug\net8.0\refint\st10487615.Shared.dll
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\obj\Debug\net8.0\st10487615.Shared.pdb
+C:\Users\RC_Student_Lab\source\repos\st10487615.CLDV_Practicum\st10487615.Shared\obj\Debug\net8.0\ref\st10487615.Shared.dll

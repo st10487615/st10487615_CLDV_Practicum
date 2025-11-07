@@ -1,0 +1,7 @@
+# Ignore Azure Functions local settings (contains secrets)
+local.settings.json
+appsettings.json
+
+# Visual Studio / Rider / IDE files
+.vs/
+
